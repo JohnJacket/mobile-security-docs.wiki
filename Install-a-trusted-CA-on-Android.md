@@ -41,3 +41,5 @@
 #### Импортирование сертификата в Burp Suite
 
 Откройте страницу Proxy и выберите "Import / Export CA Certificate” -> “Import” -> “Certificate and priate key in DER format"
+
+![1](https://raw.githubusercontent.com/awakened1712/awakened1712.github.io/master/assets/img/burp.png)
